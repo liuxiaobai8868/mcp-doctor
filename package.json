@@ -1,0 +1,19 @@
+{
+  "name": "mcp-doctor",
+  "version": "1.0.0",
+  "description": "CLI tool to diagnose why MCP (Model Context Protocol) servers fail to connect",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-doctor": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/run-selftest.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "cli", "diagnostics", "debug"],
+  "author": "liuxiaobai8868",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

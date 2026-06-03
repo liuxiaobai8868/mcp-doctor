@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "everything": {
+      "_comment": "This one works — uses npx to run the official MCP 'everything' demo server",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-everything"],
+      "env": {}
+    },
+    "broken-command": {
+      "_comment": "This one fails — the command does not exist",
+      "command": "mcp-server-that-does-not-exist",
+      "args": ["--start"],
+      "env": {}
+    },
+    "missing-env": {
+      "_comment": "This one fails — required env var is not set",
+      "command": "node",
+      "args": ["./my-api-server.js"],
+      "env": {
+        "API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    "bad-url": {
+      "_comment": "This one fails — remote server is not running",
+      "url": "http://localhost:19999/mcp"
+    }
+  }
+}
